@@ -1,0 +1,23 @@
+.wpat-summary {
+    align-items: center;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    display: flex;
+    gap: 16px;
+    margin: 20px 0;
+    padding: 16px;
+}
+
+.wpat-summary strong {
+    color: #007cba;
+    font-size: 32px;
+}
+
+.wpat-badge {
+    background: #f0f6fc;
+    border: 1px solid #b6d6f2;
+    border-radius: 4px;
+    display: inline-block;
+    padding: 2px 8px;
+    text-transform: uppercase;
+}
