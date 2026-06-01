@@ -1,6 +1,6 @@
 # WP Performance Audit Toolkit
 
-A lightweight WordPress plugin for running repeatable performance checks from the admin dashboard or through REST endpoints. It is built as a portfolio-grade starter for client audits, maintenance retainers, and technical SEO workflows.
+A lightweight WordPress plugin for running repeatable performance checks from the admin dashboard or through REST endpoints. It is built as a professional Yellow Star Design starter for client audits, maintenance retainers, and technical SEO workflows.
 
 ## Highlights
 
@@ -29,6 +29,13 @@ assets/
 1. Copy this folder into `wp-content/plugins/`.
 2. Activate `WP Performance Audit Toolkit` from the WordPress admin.
 3. Open `Tools > Performance Audit`.
+
+## Support
+
+Professional support and implementation help are available through Yellow Star Design.
+
+- Website: https://www.yellowstardesign.com/
+- Support email: emre@yellowstardesign.com
 
 ## REST Usage
 

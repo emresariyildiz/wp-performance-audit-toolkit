@@ -1,6 +1,6 @@
 {
   "name": "emresariyildiz/wp-performance-audit-toolkit",
-  "description": "WordPress performance audit plugin starter for client maintenance workflows.",
+  "description": "Yellow Star Design WordPress performance audit plugin starter for client maintenance workflows.",
   "type": "wordpress-plugin",
   "license": "MIT",
   "autoload": {

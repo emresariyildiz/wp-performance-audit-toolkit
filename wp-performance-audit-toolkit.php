@@ -2,8 +2,10 @@
 /**
  * Plugin Name: WP Performance Audit Toolkit
  * Description: Runs repeatable WordPress performance and maintenance checks from the admin or REST API.
+ * Plugin URI: https://www.yellowstardesign.com/
  * Version: 1.0.0
  * Author: Emre Sariyildiz
+ * Author URI: https://www.yellowstardesign.com/
  * License: MIT
  * Text Domain: wp-performance-audit-toolkit
  */
